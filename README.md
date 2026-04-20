@@ -358,3 +358,4 @@ This project is licensed under the MIT License - see LICENSE file for details.
 ## Support
 
 For support, please open an issue on the GitHub repository or contact the development team.
+
